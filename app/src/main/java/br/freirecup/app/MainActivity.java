@@ -607,7 +607,7 @@ public class MainActivity extends Activity {
         pageTitle("Configurações","Informações e preferências do aplicativo.");
         LinearLayout c=card(SURFACE);
         c.addView(bold("FREIRE CUP  •  ARENA",18,GOLD));
-        c.addView(txt("Versão 4.0  •  Aplicativo do organizador",12,MUTED));
+        c.addView(txt("Versão 5.0  •  Aplicativo do organizador",12,MUTED));
         gap(c,12); c.addView(bold("SEUS DADOS",12,CYAN));
         c.addView(txt("Campeonatos, equipes, resultados, agenda, premiações e perfil ficam salvos neste aparelho.",12,WHITE));
         gap(c,12); c.addView(txt("Dica: não desinstale o aplicativo para preservar os dados locais.",11,MUTED));
